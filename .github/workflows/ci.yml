@@ -13,4 +13,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
-      - run: pytest -v
+      - name: Run tests
+        env:
+          PYTHONPATH: .
+        run: pytest -v
